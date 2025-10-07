@@ -1,5 +1,5 @@
 let prom = new Promise((resolve, reject) => {
-  let number = 100;
+  let number = 1000;
   if (number > 120) {
     return resolve("yes");
   } else {

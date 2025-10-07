@@ -3,6 +3,7 @@ import './App.css'
 import PostData from './Components/PostAxios'
 import PutData from './Components/PutAxios'
 import Delete from './Components/DeleteData'
+import Delete2 from './Components/DeleteData2'
 
 function App() {
 
@@ -13,7 +14,8 @@ function App() {
     {/* <GetData></GetData> */}
     {/* <PostData></PostData> */}
    {/* <PutData></PutData> */}
-   <Delete></Delete>
+   {/* <Delete></Delete> */}
+   <Delete2></Delete2>
     </>
   )
 }
